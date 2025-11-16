@@ -1,0 +1,205 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Fira Sans", system-ui, -apple-system, Segoe UI, sans-serif;
+  background: #111827;
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+.page-header {
+  padding: 2.5rem 1.5rem 1.5rem;
+  text-align: center;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(236, 72, 153, 0.15));
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+header p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  color: #cbd5f5;
+}
+
+main {
+  max-width: 960px;
+  padding: 2rem 1.5rem 4rem;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #facc15;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #93c5fd;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+ol,
+ul {
+  padding-left: 1.35rem;
+}
+
+.sub-list {
+  list-style-type: lower-alpha;
+  margin-top: 0.5rem;
+}
+
+li {
+  margin-bottom: 0.65rem;
+}
+
+.math {
+  font-family: "Fira Sans", "DejaVu Sans", sans-serif;
+  font-style: italic;
+  color: #fde68a;
+}
+
+.figure-container {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: rgba(30, 41, 59, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 1.25rem;
+  box-shadow: 0 30px 60px -35px rgba(15, 23, 42, 0.7);
+}
+
+#diagram {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bg {
+  fill: rgba(15, 23, 42, 0.65);
+  stroke: none;
+  rx: 12;
+}
+
+.circle {
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.circle.c {
+  stroke: rgba(96, 165, 250, 0.85);
+}
+
+.circle.cp {
+  stroke: rgba(248, 113, 113, 0.85);
+}
+
+.delta {
+  stroke: rgba(248, 250, 252, 0.45);
+  stroke-dasharray: 6 6;
+  stroke-width: 1.75;
+}
+
+.diameter {
+  stroke: rgba(129, 140, 248, 0.6);
+  stroke-width: 1.5;
+  stroke-dasharray: 8 6;
+}
+
+.point {
+  fill: #f1f5f9;
+  stroke: rgba(15, 23, 42, 0.85);
+  stroke-width: 2;
+}
+
+.point.center {
+  fill: #34d399;
+  stroke: #064e3b;
+}
+
+.point.highlighted {
+  fill: #f59e0b;
+  stroke: #6b4f0b;
+}
+
+.point.hollow {
+  fill: rgba(15, 23, 42, 0.85);
+  stroke: #f1f5f9;
+  stroke-width: 2;
+}
+
+.point.draggable {
+  cursor: grab;
+}
+
+.point.draggable:active {
+  cursor: grabbing;
+}
+
+.point.handle {
+  fill: #38bdf8;
+  stroke: #0c4a6e;
+}
+
+.label-handle {
+  fill: #38bdf8;
+}
+
+.label {
+  fill: #f9fafb;
+  font-size: 16px;
+  font-weight: 500;
+  paint-order: stroke;
+  stroke: rgba(15, 23, 42, 0.85);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.aux {
+  stroke: rgba(248, 250, 252, 0.3);
+  stroke-width: 1.5;
+  marker-end: url(#arrow);
+}
+
+.arrow-head {
+  fill: rgba(248, 250, 252, 0.5);
+}
+
+.hint {
+  font-style: italic;
+  color: #c7d2fe;
+}
+
+footer {
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(15, 23, 42, 0.85);
+}

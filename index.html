@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercice 11 – Géométrie des cercles sécants</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>Exercice 11 &mdash; Cercles sécants et angles orientés</h1>
+      <p>
+        Deux cercles <span class="math">C(O)</span> et
+        <span class="math">C'(O')</span> se coupent en
+        <span class="math">A</span> et <span class="math">B</span>. Une droite
+        <span class="math">&Delta;</span> passant par <span class="math">B</span>
+        coupe le cercle <span class="math">C</span> en
+        <span class="math">M</span> et le cercle <span class="math">C'</span> en
+        <span class="math">N</span>.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Objectifs</h2>
+        <ol>
+          <li>
+            Montrer que
+            <span class="math">
+              2 \arg (\overrightarrow{AM}, \overrightarrow{AN})
+              \equiv 2 \arg (\overrightarrow{AO}, \overrightarrow{AO'})
+              \pmod{2\pi}
+            </span>
+          </li>
+          <li>
+            Les droites <span class="math">(OM)</span> et
+            <span class="math">(O'N)</span> se croisent en <span class="math">P</span>.
+            On note <span class="math">M'</span> et <span class="math">N'</span>
+            les diamétralement opposés de <span class="math">M</span> sur
+            <span class="math">C</span> et de <span class="math">N</span> sur
+            <span class="math">C'</span>.
+            <ol class="sub-list">
+              <li>Montrer que les points <span class="math">B, M', N'</span> sont alignés.</li>
+              <li>
+                Établir que
+                <span class="math">
+                  \arg(\overrightarrow{PO}, \overrightarrow{PO'})
+                  \equiv \arg(\overrightarrow{AO}, \overrightarrow{AO'}) \pmod{\pi}
+                </span>
+              </li>
+            </ol>
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Démarche détaillée</h2>
+        <article>
+          <h3>1. Relation d'angles orientés</h3>
+          <p>
+            Les points <span class="math">A</span>,
+            <span class="math">M</span>,
+            <span class="math">B</span> et
+            <span class="math">N</span> appartiennent à la droite
+            <span class="math">&Delta;</span>. En utilisant le théorème de l'angle inscrit
+            dans un cercle, on obtient :
+          </p>
+          <ul>
+            <li>
+              Dans le cercle <span class="math">C(O)</span>,
+              <span class="math">
+                \angle AOM = 2 \angle ABM = 2 \arg (\overrightarrow{AM}, \overrightarrow{AB})
+              </span>.
+            </li>
+            <li>
+              Dans le cercle <span class="math">C'(O')</span>,
+              <span class="math">
+                \angle AO'N = 2 \angle ABN = 2 \arg (\overrightarrow{AN}, \overrightarrow{AB})
+              </span>.
+            </li>
+          </ul>
+          <p>
+            La différence entre ces angles orientés est donc
+            <span class="math">
+              \angle AOM - \angle AO'N = 2 \arg(\overrightarrow{AM}, \overrightarrow{AN}).
+            </span>
+            Or, par définition de l'angle orienté entre
+            <span class="math">\overrightarrow{AO}</span> et
+            <span class="math">\overrightarrow{AO'}</span>,
+            <span class="math">
+              \angle AOM - \angle AO'N \equiv 2 \arg (\overrightarrow{AO}, \overrightarrow{AO'}) \pmod{2\pi}.
+            </span>
+            D'où la relation demandée.
+          </p>
+        </article>
+
+        <article>
+          <h3>2.a Alignement de B, M', N'</h3>
+          <p>
+            Les points <span class="math">M</span> et <span class="math">M'</span> sont opposés sur
+            <span class="math">C(O)</span>, donc
+            <span class="math">\overrightarrow{OM'} = -\overrightarrow{OM}</span>.
+            De même, <span class="math">\overrightarrow{O'N'} = -\overrightarrow{O'N}</span>.
+            Le quadrilatère <span class="math">BMM'B</span> est un parallélogramme aplati :
+            l'alignement de <span class="math">B, M, N</span> et la symétrie centrale
+            par rapport à <span class="math">O</span> implique que
+            <span class="math">B, M'</span> sont alignés avec <span class="math">B, M</span>.
+          </p>
+          <p>
+            De façon analogue, la symétrie centrale de centre <span class="math">O'</span>
+            envoie la droite <span class="math">BN</span> sur
+            <span class="math">BN'</span>, garantissant l'alignement de
+            <span class="math">B, N, N'</span>. Les deux symétries
+            envoient la droite <span class="math">&Delta;</span> sur elle-même,
+            donc <span class="math">B, M', N'</span> sont colinéaires.
+          </p>
+        </article>
+
+        <article>
+          <h3>2.b Relation d'angles à partir du point P</h3>
+          <p>
+            Posons <span class="math">P = (OM) \cap (O'N)</span>. Les triangles
+            <span class="math">POM</span> et <span class="math">PO'N</span> sont inscrits dans
+            <span class="math">C(O)</span> et <span class="math">C'(O')</span>.
+            Grâce à l'alignement de <span class="math">B, M', N'</span>, les angles au point
+            <span class="math">P</span> se relient à ceux au point <span class="math">A</span> via les
+            diamètres :
+          </p>
+          <ul>
+            <li>
+              L'angle inscrit <span class="math">\angle M'PM</span> sous-tend le diamètre
+              <span class="math">MM'</span>, donc il est droit.
+            </li>
+            <li>
+              Il en va de même pour <span class="math">\angle N'PN</span>.
+            </li>
+          </ul>
+          <p>
+            Les points <span class="math">M'</span> et <span class="math">N'</span> étant sur la
+            même droite que <span class="math">B</span>, les angles au point
+            <span class="math">P</span> héritent des relations d'angles au point
+            <span class="math">A</span>. On en déduit que
+            <span class="math">
+              \arg(\overrightarrow{PO}, \overrightarrow{PO'})
+              \equiv \arg(\overrightarrow{AO}, \overrightarrow{AO'}) \pmod{\pi}.
+            </span>
+          </p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Figure finale</h2>
+        <p>
+          La figure interactive ci-dessous illustre la configuration décrite. Vous pouvez
+          modifier l'orientation de la droite <span class="math">&Delta;</span> à l'aide de la
+          poignée <span class="math">Δ</span> pour voir l'effet sur
+          <span class="math">M</span>, <span class="math">N</span>,
+          <span class="math">M'</span>, <span class="math">N'</span> et
+          <span class="math">P</span>.
+        </p>
+        <div class="figure-container">
+          <svg id="diagram" viewBox="0 0 600 420" role="img" aria-labelledby="titre-figure">
+            <title id="titre-figure">Cercles sécants et points remarquables</title>
+            <defs>
+              <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+                <path d="M0,0 L6,3 L0,6 Z" class="arrow-head"></path>
+              </marker>
+            </defs>
+            <rect width="600" height="420" class="bg" />
+            <g id="grid"></g>
+            <g id="circle-group">
+              <circle id="circle-c" class="circle c" />
+              <circle id="circle-cp" class="circle cp" />
+            </g>
+            <line id="line-delta" class="delta" />
+            <g id="diameters">
+              <line id="diameter-mm" class="diameter" />
+              <line id="diameter-nn" class="diameter" />
+            </g>
+            <g id="points">
+              <circle id="point-o" class="point center" r="5" />
+              <text id="label-o" class="label">O</text>
+              <circle id="point-op" class="point center" r="5" />
+              <text id="label-op" class="label">O'</text>
+              <circle id="point-a" class="point" r="5" />
+              <text id="label-a" class="label">A</text>
+              <circle id="point-b" class="point draggable" r="6" />
+              <text id="label-b" class="label">B</text>
+              <circle id="direction-handle" class="point handle" r="6" />
+              <text id="label-handle" class="label">Δ</text>
+              <circle id="point-m" class="point" r="5" />
+              <text id="label-m" class="label">M</text>
+              <circle id="point-n" class="point" r="5" />
+              <text id="label-n" class="label">N</text>
+              <circle id="point-mp" class="point hollow" r="5" />
+              <text id="label-mp" class="label">M'</text>
+              <circle id="point-np" class="point hollow" r="5" />
+              <text id="label-np" class="label">N'</text>
+              <circle id="point-p" class="point highlighted" r="5" />
+              <text id="label-p" class="label">P</text>
+            </g>
+            <g id="aux-lines">
+              <line id="segment-ap" class="aux" marker-end="url(#arrow)" />
+              <line id="segment-op" class="aux" marker-end="url(#arrow)" />
+              <line id="segment-opprime" class="aux" marker-end="url(#arrow)" />
+            </g>
+          </svg>
+        </div>
+        <p class="hint">
+          Faites glisser la poignée <span class="math">Δ</span> pour
+          explorer différents cas et confirmer visuellement les résultats.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Réalisé pour l'étude de l'exercice 11 &mdash; Relations angulaires et alignements
+        issus de deux cercles sécants.
+      </p>
+    </footer>
+
+    <script src="./script.js" type="module"></script>
+  </body>
+</html>
